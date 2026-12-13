@@ -3,7 +3,7 @@
 
 package:
   name: r-import
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0f18a1e952f96c8a577c4a169089e28b3ba8838c7ecce7d0fcf0bc2821ad0745
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
